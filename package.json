@@ -1,25 +1,25 @@
 {
-    "name": "grapesjs-bootstrap",
-    "version": "1.0.1",
-    "description": "Grapesjs Bootstrap",
-    "main": "dist/grapesjs-bootstrap.min.js",
-    "repository": {
-        "type": "git"
-    },
-    "scripts": {
-        "start": "grapesjs-cli serve",
-        "build": "grapesjs-cli build",
-        "bump": "npm version patch -m 'Bump v%s'"
-    },
-    "keywords": [
-        "grapesjs",
-        "plugin"
-    ],
-    "devDependencies": {
-        "grapesjs-cli": "^2.0.0"
-    },
-    "license": "MIT",
-    "dependencies": {
-        "css": "^3.0.0"
-    }
+  "name": "grapesjs-bootstrap",
+  "version": "1.0.1",
+  "description": "Grapesjs Bootstrap",
+  "main": "dist/grapesjs-bootstrap.min.js",
+  "repository": {
+    "type": "git"
+  },
+  "scripts": {
+    "start": "node init && grapesjs-cli serve",
+    "build": "node init && grapesjs-cli build",
+    "bump": "npm version patch -m 'Bump v%s'"
+  },
+  "keywords": [
+    "grapesjs",
+    "plugin"
+  ],
+  "devDependencies": {
+    "grapesjs-cli": "^2.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "css": "^3.0.0"
+  }
 }
